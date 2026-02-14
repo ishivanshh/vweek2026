@@ -1,0 +1,2029 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine's Week 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;600&family=Inter:wght@300;500;700&family=Pacifico&family=Great+Vibes&family=Ubuntu:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Quicksand", sans-serif;
+        background: #fff5f5;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      .romantic-title {
+        font-family: "Dancing Script", cursive;
+      }
+      .fancy-title {
+        font-family: "Pacifico", cursive;
+      }
+      .elegant-text {
+        font-family: "Great Vibes", cursive;
+      }
+      .ubuntu-font {
+        font-family: "Ubuntu", sans-serif;
+      }
+
+      .aesthetic-font {
+        font-family: "Inter", sans-serif;
+        letter-spacing: -0.01em;
+      }
+
+      .calendar-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 8px;
+      }
+
+      .day-card {
+        aspect-ratio: 1 / 1;
+        transition: all 0.3s ease;
+      }
+
+      .heart-pulse {
+        animation: pulse 1.5s infinite;
+      }
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      .city-pulse {
+        animation: ring 2s infinite;
+      }
+      @keyframes ring {
+        0% {
+          r: 4;
+          opacity: 1;
+        }
+        100% {
+          r: 12;
+          opacity: 0;
+        }
+      }
+
+      .emoji-particle {
+        position: fixed;
+        pointer-events: none;
+        z-index: 100;
+        animation: floatUp 3s ease-out forwards;
+      }
+
+      @keyframes floatUp {
+        0% {
+          transform: translateY(0) scale(1);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100vh) scale(1.5);
+          opacity: 0;
+        }
+      }
+
+      .dropping-photo {
+        position: fixed;
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 3px solid white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        top: -100px;
+        animation: dropLoop 6s linear infinite;
+      }
+
+      @keyframes dropLoop {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 1;
+        }
+        90% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(110vh) rotate(360deg);
+          opacity: 0;
+        }
+      }
+
+      .modal-active {
+        display: flex !important;
+      }
+
+      .rules-content {
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+          padding 0.5s ease;
+      }
+
+      .rules-open .rules-content {
+        max-height: 1000px;
+        padding: 1.5rem;
+      }
+
+      .rules-paper {
+        background: #ffffff;
+        border-radius: 1.5rem;
+        box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+      }
+
+      .timer-badge {
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 4px 10px rgba(244, 114, 182, 0.2);
+        backdrop-blur: 4px;
+      }
+
+      .toast-msg {
+        position: fixed;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #be185d;
+        color: white;
+        padding: 0.75rem 1.5rem;
+        border-radius: 99px;
+        font-size: 0.875rem;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        pointer-events: none;
+        z-index: 100;
+        text-align: center;
+      }
+
+      .traveling-heart {
+        offset-path: path("M 390 270 Q 425 295 460 330");
+        animation: moveHeart 3s infinite ease-in-out;
+      }
+
+      /* Memory Match Flip Animation */
+      .memory-card {
+        perspective: 1000px;
+        cursor: pointer;
+      }
+      .memory-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+      }
+      .memory-card.flipped .memory-card-inner {
+        transform: rotateY(180deg);
+      }
+      .memory-card-front,
+      .memory-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 8px;
+      }
+      .memory-card-back {
+        background-color: #fce7f3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid #f9a8d4;
+      }
+      .memory-card-front {
+        transform: rotateY(180deg);
+      }
+
+      /* Dots Animation */
+      .dot-node {
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 50;
+      }
+      .dot-node.connected {
+        background-color: #ec4899;
+        box-shadow: 0 0 10px #ec4899;
+        transform: translate(-50%, -50%) scale(1.2) !important;
+      }
+
+      /* Envelope Styles */
+      .envelope-wrapper {
+        position: relative;
+        width: 200px;
+        height: 120px;
+        background: #be185d;
+        margin: 20px auto;
+        cursor: pointer;
+        transition: transform 0.4s;
+      }
+      .envelope-wrapper:hover {
+        transform: scale(1.05);
+      }
+      .envelope-flap {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        border-left: 100px solid transparent;
+        border-right: 100px solid transparent;
+        border-top: 70px solid #9d174d;
+        transform-origin: top;
+        transition: transform 0.4s 0.2s;
+        z-index: 2;
+      }
+      .envelope-open .envelope-flap {
+        transform: rotateX(180deg);
+        z-index: 0;
+      }
+      .letter-paper {
+        position: absolute;
+        bottom: 0;
+        left: 10px;
+        width: 180px;
+        height: 100px;
+        background: white;
+        transition: transform 0.6s 0.4s;
+        z-index: 1;
+        padding: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .envelope-open .letter-paper {
+        transform: translateY(-60px);
+      }
+
+      /* Tracking Bike */
+      #tracking-bike {
+        transition: left 10s linear;
+      }
+
+      @media (min-width: 640px) {
+        .nav-left {
+          left: -50px;
+        }
+        .nav-right {
+          right: -50px;
+        }
+      }
+    </style>
+  </head>
+  <body class="p-4 md:p-8 flex items-center justify-center min-h-screen">
+    <div
+      id="site-lockout"
+      class="fixed inset-0 bg-black z-[9999] hidden flex-col items-center justify-center p-8 text-center"
+    >
+      <div class="max-w-md">
+        <h2 class="text-white text-2xl font-bold mb-6 aesthetic-font">
+          you betrayed me so now going to block all the upcoming dates
+        </h2>
+        <p class="text-gray-400 mb-8 text-sm italic">
+          ask the code from user to unlock
+        </p>
+        <input
+          type="text"
+          id="unlock-code"
+          maxlength="4"
+          placeholder="____"
+          class="bg-gray-900 border-2 border-pink-500 text-white text-3xl tracking-[0.5em] text-center w-full p-4 rounded-2xl mb-6 focus:outline-none"
+        />
+        <button
+          onclick="handleUnlock()"
+          class="bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full w-full transition-all"
+        >
+          Unlock
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="forgiveness-card"
+      class="fixed inset-0 bg-white/95 backdrop-blur-md z-[9999] hidden flex-col items-center justify-center p-8 text-center"
+    >
+      <div
+        class="max-w-md bg-pink-50 p-8 rounded-[3rem] shadow-2xl border-4 border-pink-100"
+      >
+        <div class="text-6xl mb-6">💖</div>
+        <h2 class="romantic-title text-3xl text-pink-600 mb-4">
+          maaf krdiya iss baar
+        </h2>
+        <p class="elegant-text text-2xl text-gray-700">
+          aage se ni krunga, stay with me love me and kiss me
+        </p>
+        <button
+          onclick="closeForgiveness()"
+          class="mt-8 bg-pink-500 text-white px-8 py-2 rounded-full font-bold"
+        >
+          I Promise ❤️
+        </button>
+      </div>
+    </div>
+
+    <div id="calendar-toast-wait" class="toast-msg">
+      Wait for the magic day! ❤️
+    </div>
+
+    <div id="countdown-wrapper" class="fixed top-4 right-4 z-40 hidden">
+      <div
+        class="timer-badge border border-pink-200 rounded-2xl p-3 flex flex-col items-center"
+      >
+        <span
+          class="text-[10px] uppercase font-bold text-pink-500 tracking-wider"
+          >Magic Begins In</span
+        >
+        <div
+          id="countdown-timer"
+          class="font-mono text-pink-600 font-bold text-lg"
+        >
+          00:00:00:00
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-md w-full mx-auto space-y-6 relative">
+      <div
+        class="bg-white/85 backdrop-blur-lg rounded-3xl shadow-2xl overflow-hidden border border-pink-100 relative"
+      >
+        <div class="absolute inset-0 z-0 opacity-40 pointer-events-none p-4">
+          <svg
+            viewBox="0 0 1000 1000"
+            class="w-full h-full drop-shadow-lg"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M420,120 L480,150 L520,200 L550,280 L650,320 L720,400 L750,550 L700,680 L620,780 L520,880 L480,950 L440,880 L350,750 L280,600 L250,450 L220,380 L280,280 L350,200 Z"
+              fill="#FFF1F2"
+              stroke="#FDA4AF"
+              stroke-width="3"
+            />
+            <circle cx="390" cy="270" r="4" fill="#BE185D" />
+            <circle
+              cx="390"
+              cy="270"
+              r="4"
+              stroke="#BE185D"
+              stroke-width="1"
+              fill="none"
+              class="city-pulse"
+            />
+            <text
+              x="340"
+              y="265"
+              fill="#9D174D"
+              font-size="16"
+              font-weight="bold"
+            >
+              GZB
+            </text>
+            <circle cx="460" cy="330" r="4" fill="#BE185D" />
+            <circle
+              cx="460"
+              cy="330"
+              r="4"
+              stroke="#BE185D"
+              stroke-width="1"
+              fill="none"
+              class="city-pulse"
+            />
+            <text
+              x="470"
+              y="345"
+              fill="#9D174D"
+              font-size="16"
+              font-weight="bold"
+            >
+              LKO
+            </text>
+            <text font-size="28" class="traveling-heart">❤️</text>
+          </svg>
+        </div>
+
+        <div
+          class="bg-gradient-to-r from-pink-500 to-rose-400 p-6 text-white text-center relative z-10 shadow-md"
+        >
+          <h1 class="romantic-title text-4xl mb-2">Valentine's Week</h1>
+          <p class="text-pink-50 font-medium tracking-wide">
+            Let's make your week special
+          </p>
+        </div>
+
+        <div class="p-6 relative z-10">
+          <div class="calendar-grid mb-4">
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Sun
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Mon
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Tue
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Wed
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Thu
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Fri
+            </div>
+            <div
+              class="text-center text-[10px] font-bold text-rose-300 uppercase tracking-tighter"
+            >
+              Sat
+            </div>
+          </div>
+          <div id="calendar-days" class="calendar-grid"></div>
+        </div>
+
+        <div
+          class="p-4 text-center text-pink-400 text-xs italic relative z-10 bg-white/40 backdrop-blur-sm"
+        >
+          Each heart holds a promise for us...
+        </div>
+      </div>
+
+      <div
+        id="rules-container"
+        class="bg-white/90 backdrop-blur-md rounded-3xl shadow-xl border border-pink-100 overflow-hidden transition-all duration-500"
+      >
+        <button
+          onclick="toggleRules()"
+          class="w-full p-5 flex items-center justify-center gap-3 text-pink-600 font-bold hover:bg-pink-50 transition-colors"
+        >
+          <span class="text-2xl">📜</span>
+          <span class="text-xl aesthetic-font font-bold">Game Rules</span>
+          <span
+            id="chevron"
+            class="transition-transform duration-300 text-sm opacity-50"
+            >▼</span
+          >
+        </button>
+        <div class="rules-content px-0">
+          <div
+            class="rules-paper p-6 text-gray-700 leading-relaxed aesthetic-font text-sm space-y-3"
+          >
+            <p>
+              01. One day at a time: Only the heart for the current date will be
+              unlocked.
+            </p>
+            <p>
+              02. Answer truthfully: Quizzes are based on our real memories
+              together.
+            </p>
+            <p>
+              03. Navigation: Use the arrows on the sides to move back and
+              forth.
+            </p>
+            <p>
+              04. Surprises: Correct answers reveal special animations and
+              gifts!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN INTERACTIVE MODAL -->
+    <div
+      id="wish-modal"
+      class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden items-center justify-center z-50 p-6 overflow-y-auto"
+    >
+      <div
+        class="relative max-w-sm w-full transition-all duration-300"
+        id="modal-container"
+      >
+        <button
+          id="nav-back"
+          onclick="navigateBack()"
+          class="nav-btn nav-left"
+          disabled
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button
+          id="nav-forward"
+          onclick="navigateForward()"
+          class="nav-btn nav-right"
+          disabled
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+
+        <button onclick="closeModal()" class="modal-close-btn">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div
+          id="modal-content-inner"
+          class="bg-white rounded-3xl p-6 text-center shadow-2xl transition-all scale-100 min-h-[400px] flex flex-col justify-center overflow-hidden ubuntu-font"
+        >
+          <div id="modal-emoji" class="text-5xl mb-2"></div>
+          <h2
+            id="modal-title"
+            class="romantic-title text-2xl text-pink-600 mb-2"
+          ></h2>
+
+          <div id="step-container">
+            <div id="step-quiz">
+              <p
+                class="text-gray-600 text-sm mb-4 font-semibold italic"
+                id="quiz-question"
+              ></p>
+              <input
+                type="text"
+                id="quiz-answer"
+                placeholder="Your answer..."
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-4 text-center focus:outline-none focus:border-pink-300 transition-colors"
+              />
+              <p id="quiz-error" class="text-red-400 text-xs mb-4 hidden">
+                Answer is incorrect, try again!
+              </p>
+              <button
+                onclick="checkQuiz()"
+                class="bg-pink-400 hover:bg-pink-500 text-white px-8 py-2 rounded-full font-bold transition-colors w-full mb-2"
+              >
+                Submit Answer
+              </button>
+            </div>
+
+            <!-- Day 14 Memory Match Game -->
+            <div id="step-valentine-game" class="hidden">
+              <p
+                class="text-pink-500 font-bold mb-3 text-[10px] uppercase tracking-widest"
+              >
+                Memory Match Heart Challenge
+              </p>
+              <div
+                id="memory-match-board"
+                class="grid grid-cols-7 gap-1 mx-auto max-w-full"
+              ></div>
+              <div
+                id="match-score"
+                class="mt-3 text-pink-600 font-bold text-xs"
+              >
+                Pairs Found: 0/17
+              </div>
+              <button
+                onclick="skipValentineGame()"
+                class="mt-4 text-gray-400 text-[10px] underline hover:text-pink-400 transition-colors"
+              >
+                Skip Game
+              </button>
+            </div>
+
+            <div
+              id="step-valentine-mid-video"
+              class="hidden text-center flex flex-col items-center justify-center p-0 h-full"
+            >
+              <div
+                class="w-full h-80 bg-black rounded-2xl overflow-hidden shadow-2xl relative"
+              >
+                <video
+                  id="mid-video"
+                  class="w-full h-full object-cover"
+                  controls
+                  playsinline
+                >
+                  <source src="kissday.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <button
+                onclick="transitionTo('step-valentine-msg')"
+                class="mt-4 bg-pink-500 text-white px-8 py-2 rounded-full font-bold shadow-lg"
+              >
+                Continue ✨
+              </button>
+            </div>
+
+            <div
+              id="step-valentine-msg"
+              class="hidden flex flex-col items-center justify-center space-y-6"
+            >
+              <div class="text-4xl animate-pulse">💌</div>
+              <p
+                id="animated-msg"
+                class="romantic-title text-2xl text-pink-600 leading-relaxed px-4 text-center"
+              >
+                Little bit late to ask you, but will ask you in different way
+              </p>
+              <button
+                onclick="transitionTo('step-dots-game')"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold shadow-lg animate-bounce"
+              >
+                Ready?
+              </button>
+            </div>
+
+            <div id="step-dots-game" class="hidden text-center">
+              <p
+                class="text-pink-500 font-bold mb-4 text-[10px] uppercase tracking-widest"
+              >
+                Connect the dots in order
+              </p>
+              <div
+                class="relative w-full h-80 bg-pink-50 rounded-2xl border-2 border-pink-100 overflow-hidden"
+                id="dots-container"
+              >
+                <canvas
+                  id="dotsCanvas"
+                  class="absolute inset-0 w-full h-full pointer-events-none"
+                ></canvas>
+              </div>
+              <p id="dot-hint" class="mt-4 text-gray-400 text-[10px] italic">
+                Connect 1 to 13 to see the magic...
+              </p>
+        
+            </div>
+
+            <div
+              id="step-valentine-proposal"
+              class="hidden text-center flex flex-col items-center justify-center"
+            >
+              <div class="text-6xl mb-6">💍</div>
+              <h3 class="romantic-title text-3xl text-pink-600 mb-6">
+                will you be my valentine for life
+              </h3>
+              <div class="space-y-4 w-full px-4">
+                <button
+                  onclick="handleValentineProposalYes()"
+                  class="w-full bg-pink-500 hover:bg-pink-600 text-white py-4 rounded-full font-bold text-xl shadow-2xl transition-all"
+                >
+                  Yes
+                </button>
+                <p class="text-gray-400 text-[10px] italic">
+                  no button is disabled because you are mine soo not giving you
+                  any option
+                </p>
+              </div>
+            </div>
+
+            <!-- Letter Sequence Starts -->
+            <div
+              id="step-letter-delay"
+              class="hidden text-center flex flex-col items-center justify-center"
+            >
+              <div class="text-5xl mb-6">📮</div>
+              <p
+                class="romantic-title text-2xl text-pink-600 leading-relaxed px-4 mb-8"
+              >
+                i have written a letter for you, but i guess it has not reached
+                at your location till now
+              </p>
+              <button
+                onclick="transitionTo('step-porter-tracking')"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold shadow-lg"
+              >
+                Track Now
+              </button>
+            </div>
+
+            <div id="step-porter-tracking" class="hidden text-center">
+              <h3 class="font-bold text-pink-500 mb-6">
+                Real-time Delivery Tracking
+              </h3>
+              <div
+                class="relative w-full h-40 bg-gray-100 rounded-3xl border-2 border-pink-100 p-4 flex items-center overflow-hidden"
+              >
+                <div
+                  class="absolute left-6 w-4 h-4 bg-pink-600 rounded-full city-pulse"
+                ></div>
+                <span
+                  class="absolute left-4 top-24 text-[10px] font-bold text-pink-700"
+                  >SHIVI</span
+                >
+
+                <div
+                  class="absolute right-6 w-4 h-4 bg-green-500 rounded-full city-pulse"
+                ></div>
+                <span
+                  class="absolute right-4 top-24 text-[10px] font-bold text-green-700 uppercase"
+                  >My Baby</span
+                >
+
+                <div class="w-full h-1 bg-gray-300 rounded-full"></div>
+                <div
+                  id="tracking-bike"
+                  class="absolute left-6 text-3xl"
+                  style="top: 50%; transform: translateY(-50%)"
+                >
+                  🏍️
+                </div>
+              </div>
+              <p id="tracking-status" class="mt-6 text-gray-500 italic text-xs">
+                Courier is picking up your letter...
+              </p>
+            </div>
+
+            <div id="step-envelope-reveal" class="hidden text-center">
+              <p class="text-pink-600 font-bold mb-8">
+                Letter has reached your doorstep! 🏡
+              </p>
+              <div
+                id="envelope-box"
+                class="envelope-wrapper mx-auto"
+                onclick="
+                  this.classList.toggle('envelope-open');
+                  setTimeout(() => transitionTo('step-mishra-check'), 1500);
+                "
+              >
+                <div class="envelope-flap"></div>
+                <div class="letter-paper">
+                  <p class="text-[8px] italic">To: My Beautiful Wife</p>
+                </div>
+              </div>
+              <p class="mt-8 text-gray-400 text-[10px]">
+                Click the envelope to open
+              </p>
+            </div>
+
+            <div id="step-mishra-check" class="hidden text-center">
+              <div class="text-5xl mb-6">👮</div>
+              <h3 class="font-bold text-gray-700 mb-2 uppercase">
+                Identity Verification
+              </h3>
+              <p class="text-gray-400 text-[10px] mb-8 italic">
+                Confirmation for: Rose Mishra
+              </p>
+              <input
+                type="text"
+                id="mishra-code"
+                maxlength="4"
+                placeholder="Enter Secret Code"
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-4 text-center tracking-[0.5em] font-bold"
+              />
+              <p id="mishra-error" class="text-red-400 text-[10px] hidden mb-4">
+                Invalid access code!
+              </p>
+              <button
+                onclick="verifyMishraCode()"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold w-full shadow-lg"
+              >
+                Confirm
+              </button>
+            </div>
+
+            <div
+              id="step-final-letter"
+              class="hidden text-center flex flex-col items-center"
+            >
+              <div
+                class="bg-white border-4 border-pink-100 p-6 rounded-3xl shadow-inner max-w-xs mx-auto mb-6 relative overflow-hidden"
+              >
+                <div class="absolute top-0 right-0 p-2 text-pink-100 text-6xl">
+                  ❤️
+                </div>
+                <p
+                  class="romantic-title text-xl text-pink-700 leading-relaxed text-left"
+                >
+                  Rose, <br /><br />
+                  "This is a small gift from my side to make your day special.
+                  You deserve the best of the best. Will keep loving you
+                  everyday"
+                </p>
+                <p class="text-right mt-6 elegant-text text-2xl text-pink-500">
+                  - Always yours, Shivi
+                </p>
+              </div>
+              <button
+                onclick="transitionTo('step-final-surprise')"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold shadow-lg animate-pulse"
+              >
+                See Final Surprise ✨
+              </button>
+            </div>
+
+            <!-- New Final Surprise Card with Photo, Message, Song and Bye Button -->
+<div
+  id="step-final-surprise"
+  class="hidden relative w-full max-w-md mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 border-pink-200"
+  style="height: 500px;"
+>
+  <img
+    src="last.jpg"
+    id="surprise-photo"
+    class="absolute inset-0 w-full h-full object-cover z-0"
+    alt="Memory Photo"
+  />
+
+  <div class="absolute inset-0 bg-black/40 z-10"></div>
+
+  <div class="relative z-20 h-full flex flex-col items-center justify-between p-6 overflow-y-auto space-y-6 text-center">
+    
+    <div class="mt-8">
+      <p
+        class="romantic-title text-xl md:text-2xl text-white font-medium leading-relaxed drop-shadow-lg"
+        id="surprise-message"
+      >
+        “Let’s meet again on the 7th of February, 2027.<br> 
+        And if someday you’re no longer beside me,<br> 
+        come back to this link every Valentine’s <br> 
+        No matter where life takes us,<br> 
+        I’ll leave a piece of my heart here for you — always.”
+      </p>
+    </div>
+
+    <div class="w-full space-y-4 pb-4">
+      <div class="bg-white/20 backdrop-blur-md p-4 rounded-2xl border border-white/30 shadow-lg">
+        <p class="text-[10px] text-pink-200 font-bold uppercase mb-2 tracking-widest">
+          Press play for a surprise 🎵
+        </p>
+        <audio id="surprise-song" controls class="w-full h-8 opacity-90">
+          <source src="Tum Ho Rockstar 128 Kbps.mp3" type="audio/mp3" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+
+      <button
+        onclick="closeModal()"
+        class="bg-white/90 hover:bg-pink-100 text-pink-700 px-12 py-2.5 rounded-full font-bold shadow-xl transition-all text-sm uppercase tracking-wider"
+      >
+        Bye
+      </button>
+    </div>
+    
+  </div>
+</div>
+            <div id="step-reward-7" class="hidden">
+              <div
+                class="w-full h-48 bg-pink-100 rounded-2xl mb-4 overflow-hidden flex items-center justify-center border-2 border-pink-50 relative"
+              >
+                <img
+                  src="rose.jpg"
+                  alt="Rose"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <p class="text-gray-600 text-sm mb-6 leading-relaxed italic">
+                "Hukana Matata" ... Our first date ,first roses for you,so my
+                starting of happy days.
+              </p>
+              <button
+                onclick="showHookQuestion()"
+                class="bg-pink-500 hover:bg-pink-600 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Happy
+              </button>
+            </div>
+
+            <!-- Other Hidden Steps -->
+            <div id="step-hook" class="hidden">
+              <p class="text-pink-600 text-lg font-bold mb-6 text-center">
+                Abhi kaha ja rahi ho cutie, fool nahi chahiye apko?
+              </p>
+              <div class="flex gap-4">
+                <button
+                  onclick="handleHookYes()"
+                  class="bg-green-400 text-white px-6 py-2 rounded-full font-bold flex-1"
+                >
+                  Yes
+                </button>
+                <button
+                  onclick="transitionTo('step-propose-forever')"
+                  class="bg-gray-400 text-white px-6 py-2 rounded-full font-bold flex-1"
+                >
+                  No
+                </button>
+              </div>
+            </div>
+            <div id="step-pre-mini-game" class="hidden">
+              <p
+                class="text-pink-600 text-xl font-bold mb-8 italic text-center"
+              >
+                "firstly answer these questions"
+              </p>
+              <button
+                onclick="startMiniGame()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Bring it on!
+              </button>
+            </div>
+            <div id="step-mini-game" class="hidden">
+              <p
+                id="mini-game-q"
+                class="text-gray-700 text-lg font-medium mb-8 leading-relaxed"
+              ></p>
+              <div id="mini-game-options" class="flex flex-col gap-3"></div>
+            </div>
+            <div id="step-result" class="hidden">
+              <div id="result-text-container" class="mb-8">
+                <p id="result-text" class="text-gray-700 text-sm"></p>
+              </div>
+              <button
+                id="result-btn"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              ></button>
+            </div>
+            <div id="step-secret-code" class="hidden">
+              <p class="text-pink-600 text-lg font-bold mb-4 text-center">
+                Enter the 4-digit secret code
+              </p>
+              <input
+                type="text"
+                id="code-input"
+                maxlength="4"
+                placeholder="____"
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-4 text-center tracking-[0.5em] text-xl font-bold"
+              />
+              <button
+                onclick="validateSecretCode()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Unlock Surprise
+              </button>
+            </div>
+            <div id="step-propose-intro" class="hidden text-center">
+              <h3 class="text-pink-600 text-2xl font-bold mb-2">
+                Will you be my girlfriend?
+              </h3>
+              <p class="elegant-text text-xl text-gray-400 mb-8">:sorry wife</p>
+              <div class="flex gap-4">
+                <button
+                  onclick="handleProposeYes()"
+                  class="bg-green-500 text-white px-8 py-2 rounded-full font-bold flex-1"
+                >
+                  Yes
+                </button>
+                <button
+                  onclick="handleProposeNo()"
+                  class="bg-gray-400 text-white px-8 py-2 rounded-full font-bold flex-1"
+                >
+                  No
+                </button>
+              </div>
+            </div>
+            <div id="step-propose-yes" class="hidden text-center">
+              <div
+                class="bg-pink-50 p-6 rounded-3xl border-2 border-pink-100 mb-6"
+              >
+                <p class="romantic-title text-3xl text-pink-600 mb-2">hehe,</p>
+                <p class="elegant-text text-2xl text-gray-700">
+                  you are already mine, cutie
+                </p>
+              </div>
+              <button
+                onclick="transitionTo('step-propose-final')"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Final
+              </button>
+            </div>
+            <div id="step-propose-final" class="hidden text-center">
+              <div
+                class="w-full h-56 bg-pink-50 rounded-[2rem] overflow-hidden mb-6 border-2 border-pink-100"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=600"
+                  alt="Forever"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <h3 class="romantic-title text-3xl text-pink-600 mb-3">
+                My Forever Destination
+              </h3>
+            </div>
+            <div id="step-propose-no" class="hidden text-center">
+              <div
+                class="w-full h-48 bg-gray-100 rounded-2xl mb-4 overflow-hidden border-2 border-gray-200"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1594409411656-3da739743c3d?q=80&w=400"
+                  alt="Betrayal"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <button
+                onclick="handleSorry()"
+                class="bg-black text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                sorry
+              </button>
+            </div>
+            <div id="step-propose-forever" class="hidden text-center">
+              <p class="romantic-title text-2xl text-pink-600 mb-6">
+                You are already my forever ❤️
+              </p>
+            </div>
+            <div id="step-access-check-9" class="hidden">
+              <div
+                class="bg-red-50 border-4 border-red-200 p-6 rounded-[2.5rem] text-center"
+              >
+                <div class="text-5xl mb-4">🚨</div>
+                <p
+                  class="text-red-600 font-black text-xl mb-8 uppercase leading-tight italic"
+                >
+                  "did you show boobies to shivi ? dont lie"
+                </p>
+                <div class="flex gap-4">
+                  <button
+                    onclick="transitionTo('step-chocolate-selection')"
+                    class="bg-red-500 text-white px-6 py-2 rounded-full font-bold flex-1 shadow-md"
+                  >
+                    Yes
+                  </button>
+                  <button
+                    onclick="transitionTo('step-access-refusal-9')"
+                    class="bg-gray-400 text-white px-6 py-2 rounded-full font-bold flex-1 shadow-md"
+                  >
+                    No
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div id="step-access-refusal-9" class="hidden text-center">
+              <div class="text-6xl mb-6">🤨</div>
+              <p class="text-gray-700 text-xl font-black mb-8 leading-relaxed">
+                go and show right now then come back and access..
+              </p>
+              <button
+                onclick="closeModal()"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold shadow-lg"
+              >
+                Okay 🫡
+              </button>
+            </div>
+            <div id="step-chocolate-selection" class="hidden text-center">
+              <p class="mb-4 text-pink-600 font-bold text-xl">
+                Which chocolate my baby wants to eat?
+              </p>
+              <div class="grid grid-cols-2 gap-3">
+                <button
+                  onclick="handleChocolateChoice()"
+                  class="bg-pink-50 p-4 rounded-2xl text-pink-700 font-bold hover:bg-pink-100 transition shadow-sm"
+                >
+                  Kitkat
+                </button>
+                <button
+                  onclick="handleChocolateChoice()"
+                  class="bg-pink-50 p-4 rounded-2xl text-pink-700 font-bold hover:bg-pink-100 transition shadow-sm"
+                >
+                  Kinder Joy
+                </button>
+                <button
+                  onclick="handleChocolateChoice()"
+                  class="bg-pink-50 p-4 rounded-2xl text-pink-700 font-bold hover:bg-pink-100 transition shadow-sm"
+                >
+                  Dairy Milk
+                </button>
+                <button
+                  onclick="handleChocolateChoice()"
+                  class="bg-pink-50 p-4 rounded-2xl text-pink-700 font-bold hover:bg-pink-100 transition shadow-sm"
+                >
+                  Kisses
+                </button>
+              </div>
+            </div>
+            <div id="step-chocolate-pre-quiz" class="hidden text-center">
+              <div
+                class="bg-green-50 p-6 rounded-3xl border-2 border-green-100 mb-6 text-center"
+              >
+                <p class="text-green-700 text-lg font-bold mb-2">Okay ma'am!</p>
+                <p class="text-gray-600 italic">
+                  Your order will be delivered at your door steps 🍫
+                </p>
+              </div>
+              <button
+                onclick="startChocolateQuiz()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Ready
+              </button>
+            </div>
+            <div id="step-chocolate-quiz" class="hidden text-center">
+              <p
+                class="text-lg text-pink-600 font-bold mb-6 text-center"
+                id="choco-q-text"
+              ></p>
+              <input
+                type="text"
+                id="choco-q-input"
+                placeholder="Fill in the blank"
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-2 text-center focus:outline-none focus:border-pink-300"
+              />
+              <button
+                onclick="checkChocolateAnswer()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Submit
+              </button>
+            </div>
+            <div id="step-chocolate-lost" class="hidden text-center">
+              <div class="text-6xl mb-4">😿</div>
+              <input
+                type="text"
+                id="choco-retry-code"
+                maxlength="4"
+                placeholder="____"
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-4 text-center tracking-[0.5em] text-xl font-bold"
+              />
+              <button
+                onclick="retryChocolateGame()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Retry
+              </button>
+            </div>
+            <div id="step-chocolate-final-q" class="hidden text-center">
+              <p class="text-pink-600 text-lg font-bold mb-6 text-center">
+                Last chance! How many types of flavour we have used?
+              </p>
+              <input
+                type="text"
+                id="choco-final-input"
+                placeholder="Enter number..."
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-2 text-center"
+              />
+              <button
+                onclick="checkChocolateFinalAnswer()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Finish
+              </button>
+            </div>
+            <div id="step-teddy-slideshow" class="hidden text-center">
+              <div
+                class="w-full h-56 bg-pink-50 rounded-[2.5rem] overflow-hidden mb-6 border-2 border-pink-100 relative"
+              >
+                <div class="flex w-full h-full gap-1">
+                  <div class="w-2/3 h-full">
+                    <img
+                      src="https://images.unsplash.com/photo-1559440666-371182645637?q=80&w=400"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="w-1/3 h-full flex flex-col gap-1">
+                    <img
+                      src="https://images.unsplash.com/photo-1591550737017-d39a097a946e?q=80&w=400"
+                      class="w-full h-1/2 object-cover"
+                    />
+                    <img
+                      src="https://images.unsplash.com/photo-1582234080138-16f39d899538?q=80&w=400"
+                      class="w-full h-1/2 object-cover"
+                    />
+                  </div>
+                </div>
+              </div>
+              <input
+                type="text"
+                id="teddy-soft-choice"
+                placeholder="e.g. A big fluffy bear..."
+                class="w-full border-2 border-pink-100 rounded-xl p-2 text-sm text-center"
+              />
+              <button
+                onclick="handleTeddyOk()"
+                class="mt-4 bg-pink-500 text-white px-10 py-2 rounded-full font-bold w-full"
+              >
+                OK
+              </button>
+            </div>
+            <div id="step-teddy-neon-dash-intro" class="hidden text-center">
+              <h3 class="text-pink-600 text-2xl font-black mb-4">NEON DASH</h3>
+              <button
+                onclick="startNeonDash()"
+                class="bg-pink-500 text-white px-8 py-3 rounded-full font-bold w-full"
+              >
+                START MISSION
+              </button>
+            </div>
+            <div id="step-teddy-neon-dash" class="hidden">
+              <div
+                class="relative w-full h-64 bg-slate-900 rounded-3xl overflow-hidden border-4 border-pink-400"
+              >
+                <canvas
+                  id="neonDashCanvas"
+                  class="w-full h-full cursor-none"
+                ></canvas>
+              </div>
+            </div>
+            <div id="step-teddy-loss" class="hidden text-center">
+              <button
+                onclick="startNeonDash()"
+                class="bg-pink-500 text-white py-3 rounded-full font-bold"
+              >
+                Try Again
+              </button>
+              <button
+                onclick="transitionTo('step-teddy-giveup')"
+                class="bg-gray-200 text-gray-500 py-3 rounded-full font-bold"
+              >
+                Give Up
+              </button>
+            </div>
+            <div id="step-teddy-lockout" class="hidden text-center">
+              <input
+                type="text"
+                id="teddy-lock-code"
+                placeholder="____"
+                maxlength="4"
+                class="w-full border-2 border-pink-100 rounded-xl p-3 mb-4 text-center tracking-[0.5em] text-xl font-bold"
+              />
+              <button
+                onclick="handleTeddyUnlock()"
+                class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold w-full"
+              >
+                Unlock Game
+              </button>
+            </div>
+            <div id="step-promise-intro-card" class="hidden text-center">
+              <div class="flex gap-4 mt-8">
+                <button
+                  onclick="handlePromiseAccept()"
+                  class="bg-pink-500 text-white px-8 py-2 rounded-full font-bold flex-1"
+                >
+                  Yes
+                </button>
+                <button
+                  onclick="transitionTo('step-promise-no-convince')"
+                  class="bg-gray-300 text-gray-700 px-8 py-2 rounded-full font-bold flex-1"
+                >
+                  No
+                </button>
+              </div>
+            </div>
+            <div id="step-promise-no-convince" class="hidden text-center">
+              <button
+                onclick="handlePromiseAccept()"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold w-full"
+              >
+                okokok
+              </button>
+            </div>
+            <div id="step-promise-vachan" class="hidden text-center">
+              <div
+                id="promise-text"
+                class="text-lg text-pink-600 font-bold mb-8 leading-relaxed px-4"
+              ></div>
+              <div class="flex gap-4">
+                <button
+                  onclick="submitPromiseVote(true)"
+                  class="bg-green-500 text-white px-6 py-2 rounded-full font-bold flex-1"
+                >
+                  Accept
+                </button>
+                <button
+                  onclick="submitPromiseVote(false)"
+                  class="bg-rose-400 text-white px-6 py-2 rounded-full font-bold flex-1"
+                >
+                  Disagree
+                </button>
+              </div>
+            </div>
+            <div id="step-wedding-complete" class="hidden text-center">
+              <button
+                onclick="transitionTo('step-future-reveal')"
+                class="bg-pink-500 text-white px-10 py-3 rounded-full font-bold w-full shadow-2xl animate-pulse"
+              >
+                Ready? Yes!
+              </button>
+            </div>
+            <div id="step-future-reveal" class="hidden text-center">
+              <img
+                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600"
+                class="w-full h-full min-h-85 object-cover rounded-3xl"
+              />
+              <h2 class="romantic-title text-3xl text-pink-600 mt-4">
+                Our Future Life
+              </h2>
+            </div>
+            <div id="step-blinkit" class="hidden text-left">
+              <div
+                id="delivery-main-msg"
+                class="text-rose-500 font-bold text-sm mb-1 text-center"
+              ></div>
+              <div class="progress-line rounded-full mb-4 bg-gray-200/50 mt-4">
+                <div id="progress-bar" class="progress-fill rounded-full"></div>
+              </div>
+              <div id="bike" class="text-2xl mt-4">🚴</div>
+            </div>
+            <div id="step-hug-1" class="hidden text-center">
+              🫂 Coming Soon!
+            </div>
+            <div id="step-kiss-1" class="hidden text-center">
+              💋 Coming Soon!
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const START_DATE = new Date("February 7, 2026 00:00:00").getTime();
+
+      let currentDayActive = null;
+      let miniGameScore = 0;
+      let miniGameIndex = 0;
+      let photoDropInterval = null;
+
+      let chocoQIndex = 0;
+      let chocoAttemptsLeft = 3;
+      let chocoCorrectCount = 0;
+      const chocoQuestions = [
+        { q: "We are made for each _____", a: "other" },
+        { q: "I love you to the ____ and back", a: "moon" },
+        { q: "You are the apple of my ____", a: "eye" },
+      ];
+
+      let teddyLivesUsed = 0;
+      let matchedPairs = 0;
+      let flippedCards = [];
+      let lockBoard = false;
+      let connectedDots = [];
+      let dots = [];
+
+      const romPhotos = [
+        "photos/2.jpg",
+        "photos/3.jpg",
+        "photos/4.jpg",
+        "photos/5.jpg",
+        "photos/6.jpg",
+        "photos/7.jpg",
+        "photos/8.jpg",
+        "photos/9.jpg",
+        "photos/10.jpg",
+        "photos/11.jpg",
+        "photos/12.jpg",
+        "photos/13.jpg",
+        "photos/14.jpg",
+        "photos/15.jpg",
+        "photos/16.jpg",
+        "photos/17.jpg",
+        "photos/1.jpg",
+      ];
+
+      let historyStack = [];
+      let historyPointer = -1;
+      const DEV_MODE = true;
+
+      const vWeek = {
+        7: {
+          name: "Happy Cutie Day!",
+          emoji: "🌹",
+          question: "Tell me the place when i bought you roses for first time?",
+          answer: "hukana matata",
+        },
+        8: {
+          name: "",
+          emoji: "💍",
+          question: "which month of 2025 we spend most of the time together",
+          answer: "december",
+        },
+        9: { name: "Chocolate Day", emoji: "🍫", question: "", answer: "" },
+        10: { name: "Teddy Day", emoji: "🧸", question: "", answer: "" },
+        11: { name: "Promise Day", emoji: "🤝", question: "", answer: "" },
+        12: {
+          name: "Hug Day",
+          emoji: "🤗",
+          question: "Arms for hug?",
+          answer: "four",
+        },
+        13: {
+          name: "Kiss Day",
+          emoji: "💋",
+          question: "Date of last kiss?",
+          answer: "secret",
+        },
+        14: { name: "Valentine's Day", emoji: "❤️", question: "", answer: "" },
+      };
+
+      const promisesList = [
+        "Promise to always stay by your side through thick and thin.",
+        "Promise to never hide anything and keep our trust unbreakable.",
+        "Promise to always support you, even when your diet says 'no chocolate'.",
+        "Promise to keep you smiling and laugh at all my silly jokes.",
+        "Promise to listen to you even when you talk for hours.",
+        "Promise to be your best friend first and partner second.",
+        "Promise to love you more with every single passing day.",
+      ];
+      let currentPromiseIdx = 0;
+      let acceptedPromisesCount = 0;
+
+      function transitionTo(stepId) {
+        historyStack = historyStack.slice(0, historyPointer + 1);
+        historyStack.push(stepId);
+        historyPointer++;
+        renderStep(stepId);
+      }
+
+      function renderStep(stepId) {
+        const steps = [
+          "step-quiz",
+          "step-reward-7",
+          "step-hook",
+          "step-pre-mini-game",
+          "step-mini-game",
+          "step-result",
+          "step-secret-code",
+          "step-blinkit",
+          "step-propose-intro",
+          "step-propose-yes",
+          "step-propose-no",
+          "step-propose-forever",
+          "step-propose-final",
+          "step-access-check-9",
+          "step-access-refusal-9",
+          "step-chocolate-selection",
+          "step-chocolate-pre-quiz",
+          "step-chocolate-quiz",
+          "step-chocolate-lost",
+          "step-chocolate-final-q",
+          "step-teddy-slideshow",
+          "step-teddy-neon-dash-intro",
+          "step-teddy-neon-dash",
+          "step-teddy-loss",
+          "step-teddy-giveup",
+          "step-teddy-lockout",
+          "step-teddy-final-sorry",
+          "step-teddy-win",
+          "step-promise-intro-card",
+          "step-promise-no-convince",
+          "step-promise-vachan",
+          "step-wedding-complete",
+          "step-future-reveal",
+          "step-hug-1",
+          "step-kiss-1",
+          "step-valentine-game",
+          "step-valentine-mid-video",
+          "step-valentine-msg",
+          "step-dots-game",
+          "step-valentine-proposal",
+          "step-letter-delay",
+          "step-porter-tracking",
+          "step-envelope-reveal",
+          "step-mishra-check",
+          "step-final-letter",
+          "step-final-surprise",
+        ];
+        steps.forEach((s) => {
+          const el = document.getElementById(s);
+          if (el) el.classList.add("hidden");
+        });
+        const currentEl = document.getElementById(stepId);
+        if (currentEl) currentEl.classList.remove("hidden");
+
+        document.getElementById("nav-back").disabled = historyPointer <= 0;
+        document.getElementById("nav-forward").disabled =
+          historyPointer >= historyStack.length - 1;
+
+        const titleEl = document.getElementById("modal-title");
+        const emojiEl = document.getElementById("modal-emoji");
+        if ([8, 9, 10, 11, 14].includes(currentDayActive)) {
+          titleEl.classList.add("hidden");
+          emojiEl.classList.add("hidden");
+        } else {
+          titleEl.classList.remove("hidden");
+          emojiEl.classList.remove("hidden");
+        }
+
+        if (stepId === "step-dots-game") startDotsGame();
+        if (stepId === "step-porter-tracking") startPorterTracking();
+
+        if (stepId === "step-valentine-mid-video") {
+          const midVideo = document.getElementById("mid-video");
+          if (midVideo) midVideo.play().catch(() => {});
+        }
+      }
+
+      function handleValentineProposalYes() {
+        transitionTo("step-letter-delay");
+      }
+
+      function startPorterTracking() {
+        const bike = document.getElementById("tracking-bike");
+        const status = document.getElementById("tracking-status");
+        bike.style.left = "6%";
+
+        setTimeout(() => {
+          bike.style.left = "calc(100% - 60px)";
+          status.innerText = "Bike is moving fast to reach you! 🛵";
+        }, 500);
+
+        setTimeout(() => {
+          status.innerText = "Order is arriving... 📍";
+        }, 7000);
+
+        setTimeout(() => {
+          status.innerText = "Delivered! 🎉";
+          setTimeout(() => transitionTo("step-envelope-reveal"), 1500);
+        }, 10500);
+      }
+
+      function verifyMishraCode() {
+        const input = document.getElementById("mishra-code").value;
+        if (input === "6969") {
+          document.getElementById("mishra-error").classList.add("hidden");
+          transitionTo("step-final-letter");
+        } else {
+          document.getElementById("mishra-error").classList.remove("hidden");
+        }
+      }
+
+      function startDotsGame() {
+        const container = document.getElementById("dots-container");
+        container.querySelectorAll(".dot-node").forEach((n) => n.remove());
+        const canvas = document.getElementById("dotsCanvas");
+        const ctx = canvas.getContext("2d");
+        canvas.width = container.offsetWidth;
+        canvas.height = container.offsetHeight;
+
+        dots = [];
+        connectedDots = [];
+        const w = canvas.width;
+        const h = canvas.height;
+        const rawDots = [
+          { x: 0.5, y: 0.8 },
+          { x: 0.3, y: 0.7 },
+          { x: 0.15, y: 0.5 },
+          { x: 0.1, y: 0.3 },
+          { x: 0.2, y: 0.15 },
+          { x: 0.35, y: 0.1 },
+          { x: 0.5, y: 0.25 },
+          { x: 0.65, y: 0.1 },
+          { x: 0.8, y: 0.15 },
+          { x: 0.9, y: 0.3 },
+          { x: 0.85, y: 0.5 },
+          { x: 0.7, y: 0.7 },
+          { x: 0.55, y: 0.78 },
+        ];
+
+        rawDots.forEach((rd, i) => {
+          const dot = document.createElement("div");
+          dot.className =
+            "dot-node absolute w-6 h-6 bg-pink-200 rounded-full flex items-center justify-center text-[8px] font-bold text-pink-600 cursor-pointer shadow-sm border border-white";
+          dot.style.left = `${rd.x * 100}%`;
+          dot.style.top = `${rd.y * 100}%`;
+          dot.style.transform = "translate(-50%, -50%)";
+          dot.innerText = i + 1;
+          dot.onclick = () => handleDotClick(i, dot);
+          container.appendChild(dot);
+          dots.push({ x: rd.x * w, y: rd.y * h });
+        });
+
+        function drawLines() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          if (connectedDots.length < 2) return;
+          ctx.beginPath();
+          ctx.strokeStyle = "#ec4899";
+          ctx.lineWidth = 4;
+          ctx.lineCap = "round";
+          ctx.moveTo(dots[connectedDots[0]].x, dots[connectedDots[0]].y);
+          for (let i = 1; i < connectedDots.length; i++) {
+            ctx.lineTo(dots[connectedDots[i]].x, dots[connectedDots[i]].y);
+          }
+          ctx.stroke();
+        }
+        window.drawDotsLines = drawLines;
+      }
+
+      function handleDotClick(idx, el) {
+        if (idx === connectedDots.length) {
+          connectedDots.push(idx);
+          el.classList.add("connected");
+          window.drawDotsLines();
+          if (connectedDots.length === 13) {
+            setTimeout(() => {
+              const canvas = document.getElementById("dotsCanvas");
+              const ctx = canvas.getContext("2d");
+              ctx.lineTo(dots[0].x, dots[0].y);
+              ctx.stroke();
+              setTimeout(() => {
+                transitionTo("step-valentine-proposal");
+              }, 800);
+            }, 300);
+          }
+        } else if (idx < connectedDots.length) {
+          showToast("Already connected!");
+        } else {
+          showToast(`Connect dot ${connectedDots.length + 1} first!`);
+        }
+      }
+
+      function skipValentineGame() {
+        transitionTo("step-valentine-mid-video");
+      }
+
+      function showWish(day) {
+        const now = new Date().getTime();
+        const dayDate = new Date(`February ${day}, 2026 00:00:00`).getTime();
+        if (!DEV_MODE && now < dayDate) {
+          showToast("Wait for the magic day! ❤️");
+          return;
+        }
+        currentDayActive = day;
+        historyStack = [];
+        historyPointer = -1;
+        const data = vWeek[day];
+        document.getElementById("modal-title").innerText = data.name;
+        document.getElementById("modal-emoji").innerText = data.emoji;
+        if (day === 14) {
+          initValentineGame();
+          transitionTo("step-valentine-game");
+        } else {
+          document.getElementById("quiz-question").innerText = data.question;
+          document.getElementById("quiz-answer").value = "";
+          document.getElementById("quiz-error").classList.add("hidden");
+          if (day == 9) transitionTo("step-access-check-9");
+          else if (day == 10) transitionTo("step-teddy-slideshow");
+          else if (day == 11) transitionTo("step-promise-intro-card");
+          else transitionTo("step-quiz");
+        }
+        document.getElementById("wish-modal").classList.add("modal-active");
+      }
+
+      function initValentineGame() {
+        matchedPairs = 0;
+        flippedCards = [];
+        lockBoard = false;
+        document.getElementById("match-score").innerText = "Pairs Found: 0/17";
+        const board = document.getElementById("memory-match-board");
+        board.innerHTML = "";
+        const layout = [
+          0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+          1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1,
+          0, 0, 0,
+        ];
+        const data = [...romPhotos, ...romPhotos].sort(
+          () => Math.random() - 0.5,
+        );
+        let idx = 0;
+        layout.forEach((type) => {
+          const slot = document.createElement("div");
+          slot.className = "aspect-square w-full h-full";
+          if (type === 1) {
+            const pic = data[idx++];
+            const card = document.createElement("div");
+            card.className = "memory-card w-full h-full";
+            card.dataset.id = pic;
+            card.innerHTML = `<div class="memory-card-inner"><div class="memory-card-back text-[10px]">❤️</div><div class="memory-card-front"><img src="${pic}" class="w-full h-full object-cover rounded-md"></div></div>`;
+            card.onclick = () => {
+              if (
+                lockBoard ||
+                card === flippedCards[0] ||
+                card.classList.contains("flipped")
+              )
+                return;
+              card.classList.add("flipped");
+              flippedCards.push(card);
+              if (flippedCards.length === 2) {
+                if (flippedCards[0].dataset.id === flippedCards[1].dataset.id) {
+                  matchedPairs++;
+                  document.getElementById("match-score").innerText =
+                    `Pairs Found: ${matchedPairs}/17`;
+                  flippedCards = [];
+                  if (matchedPairs === 17) setTimeout(skipValentineGame, 1000);
+                } else {
+                  lockBoard = true;
+                  setTimeout(() => {
+                    flippedCards.forEach((c) => c.classList.remove("flipped"));
+                    flippedCards = [];
+                    lockBoard = false;
+                  }, 800);
+                }
+              }
+            };
+            slot.appendChild(card);
+          }
+          board.appendChild(slot);
+        });
+      }
+
+      function checkQuiz() {
+        const val = document
+          .getElementById("quiz-answer")
+          .value.toLowerCase()
+          .trim();
+        const data = vWeek[currentDayActive];
+        if (val === data.answer || (DEV_MODE && val === "skip")) {
+          if (currentDayActive == 7) transitionTo("step-reward-7");
+          else if (currentDayActive == 8) transitionTo("step-propose-intro");
+          else transitionTo("step-reward-7");
+          spawnEmojis(data.emoji);
+        } else {
+          document.getElementById("quiz-error").classList.remove("hidden");
+        }
+      }
+
+      function startMiniGame() {
+        miniGameIndex = 0;
+        miniGameScore = 0;
+        transitionTo("step-mini-game");
+        renderMiniGameQuestion();
+      }
+      function renderMiniGameQuestion() {
+        const qs = [
+          {
+            q: "1. how many flowers i gave you last month?",
+            options: ["4", "8", "12", "10"],
+            a: "8",
+          },
+          {
+            q: "2. in which month we kissed for first time ?",
+            options: ["Jan", "Feb", "Mar", "Apr"],
+            a: "Feb",
+          },
+          {
+            q: "3. how many days i can spend with you ?",
+            options: ["Forever", "30", "0", "100"],
+            a: "0",
+          },
+        ];
+        const q = qs[miniGameIndex];
+        document.getElementById("mini-game-q").innerText = q.q;
+        const container = document.getElementById("mini-game-options");
+        container.innerHTML = "";
+        q.options.forEach((opt) => {
+          const b = document.createElement("button");
+          b.className =
+            "bg-white hover:bg-pink-50 text-gray-700 py-3 px-4 rounded-2xl text-sm font-medium border border-gray-100 transition-all text-left shadow-sm";
+          b.innerText = opt;
+          b.onclick = () => {
+            if (opt.includes(q.a)) miniGameScore++;
+            miniGameIndex++;
+            if (miniGameIndex < 3) renderMiniGameQuestion();
+            else showGameResult();
+          };
+          container.appendChild(b);
+        });
+      }
+      function showGameResult() {
+        const text = document.getElementById("result-text");
+        const btn = document.getElementById("result-btn");
+        if (miniGameScore >= 2) {
+          text.innerHTML = `<span class="elegant-text text-3xl">Wow Baby You Won! 🏆</span>`;
+          btn.innerText = "Check Surprise";
+          btn.onclick = () => transitionTo("step-secret-code");
+        } else {
+          text.innerHTML = `<span class="elegant-text text-3xl text-rose-500">Oops you lost... 🥀</span>`;
+          btn.innerText = "Check Surprise";
+          btn.onclick = () =>
+            showFinalBlinkit("You lost, but my love is still on the way!");
+        }
+        transitionTo("step-result");
+      }
+
+      function startBlinkitAnimation() {
+        const bar = document.getElementById("progress-bar");
+        if (bar) bar.style.width = "0%";
+        setTimeout(() => {
+          if (bar) bar.style.width = "95%";
+          spawnEmojis("🌹");
+        }, 500);
+      }
+      function showFinalBlinkit(msg) {
+        transitionTo("step-blinkit");
+        document.getElementById("delivery-main-msg").innerText = msg;
+        startBlinkitAnimation();
+      }
+      function validateSecretCode() {
+        if (document.getElementById("code-input").value === "2323") {
+          transitionTo("step-blinkit");
+          startBlinkitAnimation();
+        }
+      }
+      function handleProposeYes() {
+        transitionTo("step-propose-yes");
+        startPhotoDrop();
+      }
+      function handleProposeNo() {
+        transitionTo("step-propose-no");
+      }
+      function handleSorry() {
+        closeModal();
+        document.getElementById("site-lockout").classList.remove("hidden");
+      }
+      function handleUnlock() {
+        if (document.getElementById("unlock-code").value === "0000") {
+          document.getElementById("site-lockout").classList.add("hidden");
+          document
+            .getElementById("forgiveness-card")
+            .classList.remove("hidden");
+        }
+      }
+      function startPhotoDrop() {
+        stopPhotoDrop();
+        photoDropInterval = setInterval(() => {
+          const img = document.createElement("img");
+          img.src =
+            "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=200";
+          img.className = "dropping-photo";
+          img.style.left = Math.random() * 90 + "vw";
+          document.body.appendChild(img);
+          setTimeout(() => img.remove(), 6000);
+        }, 600);
+      }
+      function stopPhotoDrop() {
+        if (photoDropInterval) clearInterval(photoDropInterval);
+        document.querySelectorAll(".dropping-photo").forEach((p) => p.remove());
+      }
+      function handleChocolateChoice() {
+        transitionTo("step-chocolate-pre-quiz");
+      }
+      function startChocolateQuiz() {
+        chocoQIndex = 0;
+        chocoCorrectCount = 0;
+        renderChocolateQuestion();
+        transitionTo("step-chocolate-quiz");
+      }
+      function renderChocolateQuestion() {
+        document.getElementById("choco-q-text").innerText =
+          chocoQuestions[chocoQIndex].q;
+        document.getElementById("choco-q-input").value = "";
+      }
+      function checkChocolateAnswer() {
+        const input = document
+          .getElementById("choco-q-input")
+          .value.toLowerCase()
+          .trim();
+        if (input === chocoQuestions[chocoQIndex].a || input === "skip")
+          chocoCorrectCount++;
+        chocoQIndex++;
+        if (chocoQIndex < chocoQuestions.length) renderChocolateQuestion();
+        else finishChocolateFlow();
+      }
+      function finishChocolateFlow() {
+        if (chocoCorrectCount >= 2) {
+          showFinalBlinkit(
+            "wow! baby you won chocolates but due to dieting plans , converting this to xoxox",
+          );
+        } else transitionTo("step-chocolate-lost");
+      }
+      function retryChocolateGame() {
+        if (document.getElementById("choco-retry-code").value === "7654")
+          transitionTo("step-chocolate-final-q");
+      }
+      function checkChocolateFinalAnswer() {
+        if (document.getElementById("choco-final-input").value === "3")
+          showFinalBlinkit("Final Surprise Delivered! ❤️");
+      }
+      function handleTeddyOk() {
+        transitionTo("step-teddy-neon-dash-intro");
+      }
+      function handleTeddyUnlock() {
+        if (document.getElementById("teddy-lock-code").value === "6666")
+          transitionTo("step-teddy-neon-dash-intro");
+      }
+      function startNeonDash() {
+        transitionTo("step-teddy-neon-dash");
+      }
+      function handlePromiseAccept() {
+        currentPromiseIdx = 0;
+        acceptedPromisesCount = 0;
+        renderPromiseStep();
+        transitionTo("step-promise-vachan");
+      }
+      function renderPromiseStep() {
+        document.getElementById("promise-text").innerText =
+          promisesList[currentPromiseIdx];
+      }
+      function submitPromiseVote(acc) {
+        if (acc) acceptedPromisesCount++;
+        currentPromiseIdx++;
+        if (currentPromiseIdx < promisesList.length) renderPromiseStep();
+        else {
+          document.getElementById("accepted-count").innerText =
+            acceptedPromisesCount;
+          transitionTo("step-wedding-complete");
+        }
+      }
+      function spawnEmojis(e) {
+        for (let i = 0; i < 20; i++) {
+          setTimeout(() => {
+            const el = document.createElement("div");
+            el.className = "emoji-particle";
+            el.innerText = e;
+            el.style.left = Math.random() * 100 + "vw";
+            el.style.top = "110vh";
+            document.body.appendChild(el);
+            setTimeout(() => el.remove(), 3000);
+          }, i * 50);
+        }
+      }
+      function showToast(msg) {
+        const toast = document.getElementById("calendar-toast-wait");
+        toast.innerText = msg;
+        toast.style.opacity = "1";
+        setTimeout(() => (toast.style.opacity = "0"), 3000);
+      }
+      function toggleRules() {
+        const container = document.getElementById("rules-container");
+        container.classList.toggle("rules-open");
+        document.getElementById("chevron").style.transform =
+          container.classList.contains("rules-open")
+            ? "rotate(180deg)"
+            : "rotate(0deg)";
+      }
+      function closeModal() {
+        stopPhotoDrop();
+        document.getElementById("wish-modal").classList.remove("modal-active");
+      }
+      function navigateBack() {
+        if (historyPointer > 0) {
+          historyPointer--;
+          renderStep(historyStack[historyPointer]);
+        }
+      }
+      function navigateForward() {
+        if (historyPointer < historyStack.length - 1) {
+          historyPointer++;
+          renderStep(historyStack[historyPointer]);
+        }
+      }
+      function closeForgiveness() {
+        document.getElementById("forgiveness-card").classList.add("hidden");
+      }
+      function initCalendar() {
+        const c = document.getElementById("calendar-days");
+        for (let i = 1; i <= 28; i++) {
+          const d = document.createElement("div");
+          const spec = vWeek[i];
+          d.className = `day-card relative flex items-center justify-center rounded-xl border border-pink-50 text-[10px] font-semibold text-gray-700 ${spec ? "bg-rose-100 border-rose-300 cursor-pointer hover:scale-105 z-10" : "bg-pink-50/30"}`;
+          d.innerHTML = `<span>${i}</span>`;
+          if (spec) {
+            d.onclick = () => showWish(i);
+            d.innerHTML += `<div class="heart-pulse text-[8px] absolute bottom-1">❤️</div>`;
+          }
+          c.appendChild(d);
+        }
+      }
+      function startCountdown() {
+        const t = document.getElementById("countdown-timer");
+        const w = document.getElementById("countdown-wrapper");
+        const up = () => {
+          const d = START_DATE - new Date().getTime();
+          if (d < 0) {
+            w.classList.add("hidden");
+            return;
+          }
+          w.classList.remove("hidden");
+          const ds = Math.floor(d / 86400000),
+            hs = Math.floor((d % 86400000) / 3600000),
+            ms = Math.floor((d % 3600000) / 60000),
+            ss = Math.floor((d % 60000) / 1000);
+          t.innerText = `${ds.toString().padStart(2, "0")}:${hs.toString().padStart(2, "0")}:${ms.toString().padStart(2, "0")}:${ss.toString().padStart(2, "0")}`;
+        };
+        up();
+        setInterval(up, 1000);
+      }
+      window.onload = () => {
+        startCountdown();
+        initCalendar();
+      };
+    </script>
+  </body>
+</html>
